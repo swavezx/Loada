@@ -1,0 +1,9 @@
+[project]
+name = "pe"
+languages = ["CXX"]
+
+[target.pe-tests]
+type = "executable"
+sources = ["tests/main.cpp", "include/pe/*.hpp"]
+include-directories = ["include"]
+compile-features = ["cxx_std_20"]
